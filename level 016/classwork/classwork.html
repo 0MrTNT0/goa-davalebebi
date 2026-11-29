@@ -1,0 +1,60 @@
+<!-- 
+ შექმენით form-ი სადაც მომხმარებელს მოთხოვთ:
+1. სახელი
+2. გვარი
+3. email
+4. password
+5. date of birth
+6. gender: male, female, other
+7. checkbox: "I agree to the terms and conditions"
+8. submit button 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+<label for="username">სახელი:</label>
+<input type="text" id="username" name="username">
+
+<label for="Surname">გვარი:</label>
+<input type="text" id="Surname" name="Surname">
+
+<br>
+<br>
+
+<label for="gmail">gmail:</label>
+<input type="gmail" id="gmail" name="gmail">
+
+<label for="Password">Password:</label>
+<input type="password" id="Password" name="Password">
+
+<br>
+<br>
+
+<label for="date">Date:</label>
+<input type="date">
+
+<label for="gender">gender:</label>
+<select id="gender" required>
+        <option selected ="Select" disabled >Select</option>
+        <option value="female">female</option>
+        <option value="male">male</option>
+        <option value="Other">male</option>
+</select>
+
+<label for="Chechkbox"></label>
+<Input type="checkbox">I agree to the terms and conditions</Input>
+
+<br>
+<br>
+
+<button>submit</button>
+</form>
+</body>
+</html>

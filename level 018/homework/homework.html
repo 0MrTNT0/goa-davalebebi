@@ -1,0 +1,143 @@
+<!--
+1. კომენტარის სახით თქვენი სიტყვებით ახსენით თუ რა განსხვავებაა ჩვეულებრივ დაწერილ ტექსტსა და label თეგს შორის
+2. კომენტარის სახით თქვენი სიტყვებით ახსენით თუ რატომ არის საჭირო name ატრიბუტი radio ტიპის input-ებთან
+3. კომენტარის სახით თქვენი სიტყვებით ახსენით თუ რას აკეთებს/სად გამოიყენება: required, placeholder, for, type, name, value, disabled, min, max, id, selected.
+4. შექმენით სამი page, მთავარ page-ზე დაამატეთ 2 ლინკი: "Sign up" და "Sign in", ორივე გვერდზე შექმენით შესაბამისი form-ები
+5. შექმენით საიტი სადაც გექნებათ j*b application-ის form:
+   A. firstname
+   B. lastname
+   C. phone number
+   D. email
+   E. gender (male, female, other) - radio
+   E. date of birth
+   F. position (frontend, backend, fullstack) - select
+   G. experience level (beginner, intermediate, advanced) - radio
+   H. skills (HTML, CSS, JavaScript, Python) - checkboxes
+და submit ღილაკი, მაქსიმალურად შეეცადეთ რომ ლამაზი გამოვიდეს
+-->
+
+
+<!-- #1 -->
+<!-- 
+<label></label> არის ტეგი შექმნილი იმისთის რომ გამოვიყენოთ <input> <select></select> 
+-->
+
+<!-- #2 -->
+<!--
+ro gaertiandes da mxolod erti variantisarcheva ro sheedzlos
+-->
+
+
+<!-- #3 -->
+<!-- 
+required - არის აუცილებელი რაღც რაც მომხმარებელმა აუცილებლად უნდა შეავსოს მაგ: <input type="number" required>
+placeholder - გამოიყენებ მაგალითისთვის სიტყვაზე ტეტსის შიგნიც იწერება მაგალითი თუ რა უნდა შეიყვანოს მომხმარებელმა მაგ: <input type="password" placeholder="Enter Your Password">
+for - გამოიყენება იმისთის რომ ტექსტის ცვლადი შევქნათ მაგ: <label for="67">23</label>
+type - გვაცლევს საშუალებას რომ შევქმნათ ტექსტის ჩასაწერი იმეილის ჩასაწერი და ასე შემდეგ მაგ: <input type="month" name="" id="">
+name - განსაზღვრავს ველის სახელს მაგ: <input name="username" >
+value - ინახავს მომხმარეებლის მიერ ჩაწერილ ინფორმაციას მაგ: <option value="male">male</option>
+disabled - გვაძლევს საშალებას რომ არჩევა მოვხსნათ და მომხმარებელმა ვერმონიშნოს მაგ: <option selected ="Select" disabled >Select</option>
+min/max - გვაძლევს საშუალებას რომ მომხმარებელს შევაყვანინოთ მინიმუმი რიცხვი და მაქსიმუმიც მაგ: <input type="number" min="5" max="10">
+id - გვაძლევს მნიშნელობას რომ კონკრეტულ ელემეს შევეხოთ მაგ: <input type="text" name="" id="miwvdiamasss">
+selected - გვაძლევს საშუალებას რომ თავიდანვე არჩეული იყოს შესაბამისი ელემენტი მაგ: <option selected ="Select">Select</option>
+ -->
+
+
+<!-- #4 -->
+<!-- 
+<h1>Welcome To Our WEBSITE!</h1>
+<H3>To Continue Using Site Please <H3>Sign In / Sign Up</H3></H3>
+
+<a href="../homework/homeworkotherfiles/SignIn.html"><button>Sign In</button></a> <a href="../homework/homeworkotherfiles/signup.html"><button>Sign Up</button></a> 
+-->
+
+
+<!-- #5 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+</head>
+<body>
+
+   <h1>j*b application <h3>You Need This U Stink</h3></h1>
+<form>
+   <label for="firstname">First Name:</label>
+   <input type="text" name="firstname" id="firstname" placeholder="Lasha" required>
+
+   <label for="lastname">Last Name:</label>
+   <input type="text" name="lastname" id="lastname" placeholder="Lomia" required>
+   
+   <br>
+   <br>
+
+   <label for="number">Number:</label>
+   <input type="number" name="number" id="number" placeholder="+995 567676767" required>
+
+   <label for="Gmail">Gmail:</label>
+   <input type="email" name="Gmail" id="Gmail" placeholder="Lashalomia@gmail.com" required>
+
+   <br>
+   <br>
+
+   <label for="Gender">Gender</label>
+   <select id="Gender" required>
+        <option selected ="Select" disabled >Select</option>
+        <option value="female">female</option>
+        <option value="male">male</option>
+        <option value="Other">male</option>
+</select>
+
+<label for="Date">Date Of Birth:</label>
+<input type="date" name="Date" id="Date">
+
+<br>
+<br>
+
+   <label for="Position">Position:</label>
+   <select id="Position" required>
+        <option selected ="Select" disabled >Select</option>
+        <option value="FrontEnd">FrontEnd</option>
+        <option value="BackEnd">BackEnd</option>
+        <option value="FullStack">FullStack</option>
+</select>
+
+<label>experience:</label>
+
+<input type="radio" id="exp1" name="exp" value="beginner">
+<label for="exp1">Beginner</label>
+
+<input type="radio" id="exp2" name="exp" value="intermediate">
+<label for="exp2">Intermediate</label>
+
+<input type="radio" id="exp3" name="exp" value="advanced">
+<label for="exp3">Advanced</label>
+
+<br>
+<br>
+
+<label>Skills:</label>
+
+<label for="html">Html</label>
+<input type="checkbox" id="Html" value="Html">
+
+<label for="Css">Css</label>
+<input type="checkbox" id="Css" value="Css">
+
+<label for="JavaScript">JavaScript</label>
+<input type="checkbox" id="JavaScript" value="JavaScript">
+
+<label for="Python">Python</label>
+<input type="checkbox" id="Python" value="Python">
+
+<br>
+<br>
+
+<button>SUBMIT</button>
+
+</form>
+
+</body>
+</html>

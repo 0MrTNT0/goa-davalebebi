@@ -22,16 +22,15 @@
 
 #3
 # def sum_of_digits():
-#     num = str(58392)
-#     zero = 0
-#     total= 0
+#     number =58392
+#     total = 0
+#     while number > 0:
+#         digit = number % 10
+#         total += digit
+#         number //= 10
+#     print(f"ციფრების ჯამი: {total}")
 
-#     while zero < len(num):
-#         total = total + int(num[zero])
-#         zero = zero + 1
-#         print(total)
-
-# sum_of_digits ()
+# sum_of_digits()
 
 
 #4

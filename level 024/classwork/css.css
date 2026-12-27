@@ -1,0 +1,25 @@
+/* #1 */
+/* #button {
+    color: rgb(255, 0, 0);
+    border: 100px;
+    background-color: black;
+    padding: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} */
+
+/* #2 */
+
+.boqsi {
+    width: 200px;
+    height: 100px;
+    background-color: blue;
+    border: 5px solid red;
+    border-radius: 50%;
+}
+
+.meoreboqsi {
+    background-color: pink;
+    border: 20px solid yellow;
+    padding: 10px 50px;
+    margin-top: 20px;
+}
